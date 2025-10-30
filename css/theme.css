@@ -1,0 +1,104 @@
+:root{
+  --if-azul:#004aad;
+  --if-laranja:#ff6a00;
+  --if-azul-escuro:#00337a;
+  --if-texto:#1f2937;
+  --if-cinza:#f6f7fb;
+}
+/* Faz com que a página ocupe sempre 100% da altura */
+html, body {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* O conteúdo ocupa o espaço restante entre header e footer */
+main {
+  flex: 1;
+}
+
+/* O footer sempre fica em baixo */
+footer {
+  margin-top: auto;
+}
+
+
+body{color:var(--if-texto);}
+.navbar, header.site-header{background: #ffffff; border-bottom:1px solid #eef0f4;}
+.navbar .nav-link, .navbar-brand{color:var(--if-azul)!important; font-weight:600;}
+.navbar .nav-link:hover{color:var(--if-laranja)!important;}
+.navbar-brand img{height:44px; display:block;}
+
+.hero{
+  background:
+    linear-gradient( to bottom right, rgba(0,0,0,.35), rgba(0,0,0,.15) ),
+    url("../images/hero-gospel.jpg") center/cover no-repeat;
+  color:#fff;
+  padding:68px 0;
+}
+.hero h1{font-weight:800;}
+.hero .lead{opacity:.95}
+
+.bg-white.player-wrap{border:1px solid #eef0f4}
+
+.btn-primary{
+  background:var(--if-azul);
+  border-color:var(--if-azul);
+}
+.btn-primary:hover{background:var(--if-azul-escuro); border-color:var(--if-azul-escuro)}
+.btn-outline-primary{
+  color:var(--if-azul);
+  border-color:var(--if-azul);
+}
+.btn-outline-primary:hover{
+  background:var(--if-azul);
+  color:#fff;
+}
+
+.badge-category{
+  display:inline-block;
+  background: rgba(255,106,0,.1);
+  color: var(--if-laranja);
+  border:1px solid rgba(255,106,0,.35);
+  padding:.25rem .5rem;
+  border-radius:999px;
+  font-weight:600;
+  font-size:.75rem;
+  letter-spacing:.03em;
+}
+
+.card{border:1px solid #eef0f4; border-radius:18px;}
+.card-img-top{border-top-left-radius:18px; border-top-right-radius:18px;}
+.card-title{color:var(--if-azul); font-weight:700}
+.card-footer{border-top:1px solid #eef0f4}
+
+footer.site-footer{
+  background: #0b1840;
+  color:#dbe3ff;
+  padding:28px 0;
+}
+footer.site-footer a{color:#fff; text-decoration:none}
+footer.site-footer a:hover{color:var(--if-laranja)}
+
+audio{outline:none}
+
+/* Badge laranja da marca */
+.bg-orange {
+  background: #ff6a00 !important;
+  color: #fff !important;
+}
+
+/* Player container – borda suave */
+.player-wrap { border: 1px solid #eef0f4; }
+
+/* (opcional) Azul da marca para "text-primary" */
+.text-primary { color: #004aad !important; }
+.btn-primary {
+  background-color: #004aad;
+  border-color: #004aad;
+}
+.btn-primary:hover {
+  background-color: #003882;
+  border-color: #003882;
+}

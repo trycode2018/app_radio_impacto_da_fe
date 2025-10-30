@@ -1,0 +1,143 @@
+/* === Personalizações Globais === */
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  background-color: #fdfdfd;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* Links */
+a {
+  color: #ff6600;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+a:hover {
+  color: #cc5200;
+  text-decoration: underline;
+}
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(90deg, #ff6600, #ff8533);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .nav-link {
+  color: #fff !important;
+  font-weight: 500;
+}
+
+.navbar .nav-link:hover {
+  color: #222 !important;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  padding: 6px 12px;
+  transition: 0.3s;
+}
+
+/* Banner/Slider */
+.carousel-item img {
+  height: 500px;
+  object-fit: cover;
+  filter: brightness(0.9);
+}
+
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Player de Áudio */
+.audio-player {
+  background: #fff;
+  border: 2px solid #ff6600;
+  padding: 10px 20px;
+  border-radius: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.audio-player button {
+  background: #ff6600;
+  border: none;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.audio-player button:hover {
+  background: #cc5200;
+}
+
+/* Footer */
+footer {
+  background: #111;
+  color: #fff;
+  padding: 30px 0;
+  text-align: center;
+}
+
+footer .social-icons a {
+  display: inline-block;
+  margin: 0 8px;
+  color: #fff;
+  font-size: 1.5rem;
+  transition: 0.3s;
+}
+
+footer .social-icons a:hover {
+  color: #ff6600;
+  transform: scale(1.2);
+}
+
+.about-hero {
+  background: url('/radio/images/banner_about.jpg') center/cover no-repeat;
+  padding: 100px 20px;
+}
+
+.founder-card img,
+.leader-card img {
+  height: 300px;
+  object-fit: cover;
+}
+
+.founder-card:hover,
+.leader-card:hover {
+  transform: translateY(-5px);
+  transition: all 0.3s ease-in-out;
+}
+
+.list-group-item {
+  font-size: 1.1rem;
+  padding: 12px 20px;
+}
+
+.custom-list {
+  list-style: none;
+  padding: 0;
+}
+
+.custom-list li {
+  position: relative;
+  padding-left: 30px;
+  margin-bottom: 12px;
+  font-size: 1.1rem;
+  color: #444;
+}
+
+.custom-list li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #ff6600;
+  /* cor do destaque */
+  font-weight: bold;
+}
+
